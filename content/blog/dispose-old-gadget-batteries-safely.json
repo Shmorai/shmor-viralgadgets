@@ -1,0 +1,81 @@
+{
+  "eyebrow": "Safety · Batteries",
+  "title": "How to Dispose of Old Gadget Batteries Safely",
+  "description": "Got new gadgets for Christmas? Here is how to recycle old lithium-ion batteries, power banks and devices safely, and what to do if one is swollen or damaged.",
+  "h1": "How to get rid of old gadget batteries safely (and why the bin is the wrong place)",
+  "intro": "New gadgets mean old ones: the previous phone, a tired power bank, a dead vape-style device or a swollen earbud case. They almost all contain lithium-ion batteries, which should never go in the household bin. This guide covers the basic safe-disposal steps, based on US Environmental Protection Agency (EPA) guidance, and what to do with a damaged battery. Rules differ by country and area, so check your local scheme too.",
+  "keywords": [
+    "dispose lithium ion battery",
+    "recycle old power bank",
+    "how to recycle old phone",
+    "battery recycling near me",
+    "swollen battery what to do",
+    "old gadgets what to do",
+    "can i put batteries in the bin",
+    "recycle electronics",
+    "lithium battery fire risk",
+    "battery disposal uk",
+    "battery disposal usa"
+  ],
+  "cardText": "Where old lithium-ion batteries and gadgets should go, and how to store them safely until then.",
+  "blocks": [],
+  "sections": [
+    {
+      "h2": "Why lithium-ion batteries should not go in the bin",
+      "html": "<p>The EPA says used lithium-ion batteries and devices containing them should not go in household rubbish or recycling bins. Batteries that are damaged or crushed in waste and recycling systems can start fires, and even used batteries can hold enough energy to injure someone or cause a fire. This applies to phones, laptops, tablets, power banks, earbuds, e-cigarettes, cameras, toys and more.</p>"
+    },
+    {
+      "h2": "Where to take old gadgets and batteries",
+      "html": "<p>The EPA suggests three routes: certified electronics recyclers, participating retailer take-back programmes, or your local solid waste or household hazardous waste programme. Batteries that come out of a product easily, such as power-tool batteries, can go to specialised battery recyclers or retailers that take them back. In the US, Earth911 and Call2Recycle have search tools for drop-off points. Larger batteries, such as those in e-bikes, vehicles or home storage, should go back to the manufacturer, dealer or installer. If you are in the UK or Europe, use your council's recycling centre or a retailer take-back scheme, and check your local authority's website for the rules.</p>"
+    },
+    {
+      "h2": "How to store a battery until you can drop it off",
+      "html": "<p>Until you reach a collection point, the EPA advises two simple steps:</p><ul><li><strong>Tape the terminals</strong> with non-conductive tape, such as electrical tape.</li><li><strong>Bag it:</strong> put each battery, or each device containing one, in its own plastic bag.</li></ul><p>Keep them somewhere cool and dry, away from anything flammable and out of children's reach. Do not stack loose batteries in a drawer where metal objects could touch the contacts.</p>"
+    },
+    {
+      "h2": "What to do with a swollen, hot or damaged battery",
+      "html": "<p>The EPA's advice for damaged batteries is to contact the battery or device manufacturer for specific handling instructions. Stop using and charging a swollen or damaged device. Our guides to <a href=\"/blog/unsafe-chargers-power-banks-how-to-check/\">checking unsafe chargers and power banks</a> and <a href=\"/blog/power-banks-on-planes/\">power banks on planes</a> cover related safety points. If a battery is hot, smoking or smelling, move away from it and contact emergency services if there is a fire risk.</p>"
+    },
+    {
+      "h2": "Before you recycle: wipe, sell or trade in",
+      "html": "<p>If a gadget still works, wiping it and selling or trading it in keeps it out of the waste stream. Our <a href=\"/blog/buying-refurbished-tech/\">refurbished tech guide</a> explains how the second-hand market works. Always sign out of accounts and factory-reset personal devices first.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put a dead battery in the household bin?",
+      "a": "The EPA says no for lithium-ion batteries: damaged or crushed batteries in waste systems can start fires, so use a recycler, retailer take-back or local hazardous-waste programme."
+    },
+    {
+      "q": "How do I store old batteries safely?",
+      "a": "Tape the terminals with non-conductive tape and put each battery or device in its own plastic bag, as the EPA advises."
+    },
+    {
+      "q": "What if my battery is swollen?",
+      "a": "Stop using it and contact the battery or device manufacturer for handling instructions, as the EPA advises for damaged batteries."
+    },
+    {
+      "q": "Do these rules apply outside the US?",
+      "a": "The principle is the same, but schemes and laws differ. Check your local council or national recycling scheme."
+    }
+  ],
+  "sources": [
+    {
+      "title": "US EPA: Used lithium-ion batteries",
+      "url": "https://www.epa.gov/recycle/used-lithium-ion-batteries"
+    }
+  ],
+  "related": [
+    "blog/unsafe-chargers-power-banks-how-to-check"
+  ],
+  "type": "post",
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "slug": "blog/dispose-old-gadget-batteries-safely",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1526738549149-8e07eca6c147",
+    "alt": "A silver iPhone next to a cup and a MacBook",
+    "credit": "AltumCode",
+    "creditUrl": "https://unsplash.com/@altumcode"
+  }
+}
