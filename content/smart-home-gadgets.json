@@ -27,7 +27,7 @@
   "sections": [
     {
       "h2": "Smart home privacy basics",
-      "html": "<ul><li>Use a strong, unique password and turn on two-step verification for each smart home app.</li><li>Review voice-recording and camera settings; most speakers have a mic-off button and displays a camera shutter.</li><li>Keep devices updated, and buy from brands that promise security updates.</li><li>Point cameras at your own property. In the UK, the ICO has guidance for home CCTV that captures public areas or neighbours.</li></ul>"
+      "html": "<ul><li>Use a strong, unique password and turn on two-step verification for each smart home app.</li><li>Review voice-recording and camera settings; most speakers have a mic-off button and displays a camera shutter.</li><li>Keep devices updated, and buy from brands that promise security updates.</li><li>Point cameras at your own property. In the UK, the ICO has guidance for home CCTV that captures public areas or neighbours.</li></ul><p>In the US, [[link:rk815-home|Sharper Image®]] sells home electronics and air purifiers alongside gadget gifts. Apply the same checks: app permissions, security updates and how long the brand supports the device.</p>"
     }
   ],
   "related": [
@@ -45,5 +45,5 @@
     "robot vacuum",
     "smart speaker"
   ],
-  "updated": "2026-10-14"
+  "updated": "2026-12-02"
 }
