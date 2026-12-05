@@ -1,0 +1,84 @@
+{
+  "eyebrow": "Explainer · Charging",
+  "title": "Qi2 Wireless Charging Explained: What to Know",
+  "description": "What is Qi2 wireless charging, and what is Qi2 25W? How magnetic alignment works, how to spot genuine certified chargers and what to check before buying.",
+  "h1": "Qi2 wireless charging explained: is it worth upgrading your charger?",
+  "intro": "Magnetic wireless chargers are all over social feeds and Christmas gift lists, and the labels are confusing: Qi, Qi2, Qi2 25W. This guide explains what the standard actually promises, using the organisation that runs it, and gives you a simple checklist so you buy a genuine, certified charger rather than a lookalike.",
+  "keywords": [
+    "qi2 wireless charging",
+    "what is qi2",
+    "qi2 vs qi",
+    "qi2 25w",
+    "qi2 charger explained",
+    "magnetic wireless charger",
+    "qi2 certified charger",
+    "wireless charging standard",
+    "best magnetic wireless charger",
+    "is qi2 worth it",
+    "qi2 compatible phones",
+    "wireless charger gift"
+  ],
+  "cardText": "What Qi2 and Qi2 25W mean, how magnetic alignment works and how to check a charger is certified.",
+  "blocks": [],
+  "sections": [
+    {
+      "h2": "What is Qi2 wireless charging?",
+      "html": "<p>Qi (pronounced \"chee\") is the wireless charging standard run by the Wireless Power Consortium (WPC). <strong>Qi2</strong> is its latest generation, launched in late 2023. According to the WPC, it adds faster charging, <strong>magnetic alignment</strong> and built-in safety features, and introduced 15W fast charging for certified mobile devices.</p><p>The headline change is the magnets. Earlier Qi chargers relied on you placing the phone in the right spot; with Qi2, compatible phones snap into alignment with the charger, so you do not have to hunt for the sweet spot. Better alignment matters because a badly placed phone charges slowly and wastes energy as heat.</p>"
+    },
+    {
+      "h2": "What does Qi2 25W add?",
+      "html": "<p>The WPC says <strong>Qi2 25W</strong> arrived in 2025 and raises power by nearly 70% compared with 15W Qi2. It describes a charge from 0 to 50% in about 30 minutes for a smartphone. Those are the WPC's own figures for a certified setup, so treat them as best-case: real speeds depend on your phone, its battery level, the charger, the power adapter and the temperature.</p><p>Both the phone and the charger need to support the faster level. If your phone is limited to 15W, a 25W charger will still work but will not make it charge faster. Check your phone maker's specifications page for the maximum wireless charging speed it supports.</p>"
+    },
+    {
+      "h2": "Do you need a Qi2 charger?",
+      "html": "<p>Often, no. If your current wireless charger works for an overnight top-up on a bedside table, the upgrade is mostly about convenience and speed. A Qi2 magnetic charger is more worth considering if:</p><ul><li>your phone supports Qi2 magnets and you are tired of misaligned charging;</li><li>you want a stand or pad that holds the phone in place;</li><li>you are choosing a gift for someone whose phone is compatible.</li></ul><p>If the phone does not support Qi2, ask the maker whether a Qi2 charger will still charge it at standard Qi speeds and whether it will stay attached. Do not assume. For gift buying more broadly, our <a href=\"/blog/christmas-tech-gifts-by-age/\">Christmas tech gifts by age</a> list has other ideas.</p>"
+    },
+    {
+      "h2": "How to check a charger is genuinely certified",
+      "html": "<p>Viral listings sometimes show the Qi or Qi2 logo on chargers that have never been tested. The WPC states that <strong>only certified products may use the Qi or Qi2 logo</strong>, and that products are tested in independent, authorised labs for safety and interoperability. It also runs a certified products database, linked from its product database page, where you can search for a charger.</p><ul><li><strong>Search the WPC database</strong> for the brand and model before you buy.</li><li><strong>Be wary of unbranded listings</strong> that claim huge speeds with no model number to look up.</li><li><strong>Check the power adapter</strong>. Charger makers specify what adapter they need to hit full speed; use the one listed, from a reputable source.</li><li><strong>Look for retailer and safety information</strong>. Our guide to <a href=\"/blog/unsafe-chargers-power-banks-how-to-check/\">unsafe chargers and power banks</a> explains how to check marks and sellers.</li></ul>"
+    },
+    {
+      "h2": "Tips for using a magnetic charger day to day",
+      "html": "<ul><li><strong>Mind your case.</strong> A thick or non-magnetic case can weaken the grip or the alignment. Check what the case maker says about magnetic charging.</li><li><strong>Keep cards away.</strong> Do not store bank or hotel cards between your phone and a magnetic charger unless the maker says it is fine.</li><li><strong>Let it breathe.</strong> If your phone or charger gets unusually hot, stop and unplug it.</li><li><strong>Remember cables are still faster in many cases.</strong> Wireless charging is about convenience; if you are in a hurry, check your phone's own advice on wired charging speeds.</li></ul><p>If a charger arrives faulty or does not match the listing, see our guide on <a href=\"/blog/returning-viral-gadgets-your-rights/\">returning viral gadgets and your rights</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between Qi and Qi2?",
+      "a": "The Wireless Power Consortium says Qi2 adds magnetic alignment, 15W fast charging for certified devices and built-in safety features to the Qi standard."
+    },
+    {
+      "q": "What is Qi2 25W?",
+      "a": "It is a faster tier of Qi2 introduced in 2025. The WPC says it raises power by nearly 70% and can charge a phone from 0 to 50% in about 30 minutes under its test conditions. Your phone must support it too."
+    },
+    {
+      "q": "How do I know a Qi2 charger is genuine?",
+      "a": "Only certified products may use the Qi or Qi2 logo. Search for the exact brand and model in the WPC's certified products database before you buy."
+    },
+    {
+      "q": "Will a Qi2 charger work with my older phone?",
+      "a": "Check with the phone and charger makers. Magnetic alignment needs a compatible phone or magnetic case; do not assume a charger will hold or charge at full speed otherwise."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wireless Power Consortium: Qi wireless charging",
+      "url": "https://www.wirelesspowerconsortium.com/qi/"
+    }
+  ],
+  "related": [
+    "blog/unsafe-chargers-power-banks-how-to-check",
+    "blog/christmas-tech-gifts-by-age"
+  ],
+  "relatedTitle": "More charging and gift guides",
+  "slug": "blog/qi2-wireless-charging-explained",
+  "type": "post",
+  "date": "2026-12-05",
+  "updated": "2026-12-05",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1526738549149-8e07eca6c147",
+    "alt": "A silver iPhone next to a cup and a MacBook",
+    "credit": "AltumCode",
+    "creditUrl": "https://unsplash.com/@altumcode"
+  }
+}
