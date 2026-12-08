@@ -1,0 +1,93 @@
+{
+  "eyebrow": "Guide · Gifts · Safety",
+  "title": "Setting Up a Child’s New Gadget: Parental Controls",
+  "description": "Got a tablet, console or phone for a child this Christmas? A step-by-step checklist for parental controls on Apple, Google Family Link and Nintendo devices.",
+  "h1": "Setting up a new gadget for a child: a parental controls checklist",
+  "intro": "The best time to set up parental controls is before the wrapping paper comes off. A tablet, phone or console that is configured in advance saves arguments later. This checklist uses the manufacturers’ own help pages for Apple, Google and Nintendo, so you know where each setting lives. Menus change with software updates, so treat the steps as a guide and check the maker’s page if something looks different.",
+  "keywords": [
+    "parental controls setup",
+    "set up child tablet",
+    "apple family sharing child account",
+    "google family link setup",
+    "nintendo switch parental controls",
+    "christmas gadgets for kids safety",
+    "ask to buy ipad",
+    "screen time settings child",
+    "parental controls checklist",
+    "new tablet for child setup",
+    "switch 2 parental controls",
+    "kids gadget gift safety"
+  ],
+  "cardText": "A practical setup checklist for parental controls on Apple, Google and Nintendo devices before gifting.",
+  "blocks": [],
+  "sections": [
+    {
+      "h2": "Before you start: accounts and a plan",
+      "html": "<p>Parental controls are tied to accounts, so create the child’s account first and link it to yours. Decide the basics in advance: when devices are used, which apps are allowed, and whether purchases need your approval. Do the setup somewhere private, because you will be entering your own passwords and passcodes.</p><p>Gifts that are already unwrapped and activated at a shop may not be set up for a child, so check. Our <a href=\"/blog/smart-gadget-gifts-security-checklist/\">smart gadget security checklist</a> covers general account safety for gifts.</p>"
+    },
+    {
+      "h2": "Apple iPhone and iPad: Family Sharing and Screen Time",
+      "html": "<p>Apple says the child needs their own Apple Account that is part of your Family Sharing group. Once linked, you manage settings from Settings &gt; Family &gt; the child’s name. Apple lists these main areas:</p><ul><li><strong>Apps &amp; Websites:</strong> allow or block specific apps and sites.</li><li><strong>Time Allowances and Screen Time Schedule:</strong> set limits by app category or a daily budget, with different weekday and weekend routines.</li><li><strong>Allowed Contacts:</strong> control who your child can communicate with in Messages, FaceTime and Phone.</li><li><strong>Communication Safety:</strong> blurs photos and videos in messages that contain detected nudity, gore or violence.</li><li><strong>Content &amp; Privacy Restrictions:</strong> age-based content ratings and privacy settings.</li></ul><p>Turn on <strong>Ask to Buy</strong> (under Apps &amp; Websites &gt; Restrictions) so that purchase requests come to you to approve or decline. In some regions it is on by default for under-18s and cannot be turned off.</p>"
+    },
+    {
+      "h2": "Android and Chromebook: Google Family Link",
+      "html": "<p>Google’s Family Link lets parents supervise a child’s account. Its Chrome controls include a website filter (allow all sites, block sexually explicit sites, or allow approved sites only), approved and blocked site lists, and the option to review your child’s requests to visit a blocked site. You can also stop children adding Chrome extensions and block sites asking for location, camera or microphone access.</p><p>One limit worth knowing from Google’s own page: on Windows, Mac, Linux, iPhone and iPad, a child can sign out of Chrome or use another browser, and Family Link’s Chrome settings then won’t apply. Set up controls on the device itself as well.</p>"
+    },
+    {
+      "h2": "Nintendo Switch and Switch 2",
+      "html": "<p>Nintendo offers parental controls on the console itself and through its free Nintendo Switch Parental Controls app. The app shows a six-digit link code that you enter on the console under System Settings &gt; Parental Controls. A Nintendo Account for someone aged 18 or over is required to use the app, and it can link to up to eight consoles. For two parents to share management, both accounts need the Parent/Guardian role in the same family group. Purchase and viewing limits for the eShop, friend suggestions and information sharing are managed in the Nintendo Account settings.</p><p>For the consoles and handhelds our readers ask about most, see <a href=\"/gaming-gadgets/\">gaming gadgets</a> and our <a href=\"/blog/gaming-handhelds-compared/\">handheld comparison</a>.</p>"
+    },
+    {
+      "h2": "Setup checklist and a conversation with your child",
+      "html": "<ol><li>Create the child’s account and link it to your family group.</li><li>Set a passcode only you know.</li><li>Turn on purchase approval and set spending rules.</li><li>Set daily time allowances and quiet hours.</li><li>Set age-appropriate content ratings and a web filter.</li><li>Review who your child can contact.</li><li>Test the device as your child would, then agree house rules together.</li></ol><p>Settings help, but talking about what to do if something upsetting appears helps more. For ideas by age, see <a href=\"/blog/christmas-tech-gifts-by-age/\">Christmas tech gifts by age</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can my child get around parental controls?",
+      "a": "Sometimes. Google notes, for example, that on some platforms a child can use another browser or sign out of Chrome, so Family Link’s Chrome settings no longer apply. Set controls on the device as well as in apps, and keep your passcodes private."
+    },
+    {
+      "q": "What does Apple’s Ask to Buy do?",
+      "a": "It sends a purchase or download request to a parent or guardian, who can approve or decline it. Apple says it is turned on by default for children under 18 in some regions."
+    },
+    {
+      "q": "Do I need a Nintendo Account to use the parental controls app?",
+      "a": "Yes. Nintendo says the Switch Parental Controls app needs a Nintendo Account belonging to a user aged 18 or over."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Set up Family Sharing, Screen Time and Ask to Buy for a child",
+      "url": "https://support.apple.com/en-gb/105121"
+    },
+    {
+      "title": "Google Account Help: Family Link Chrome settings for your child",
+      "url": "https://support.google.com/families/answer/7087030"
+    },
+    {
+      "title": "Nintendo Support: Share Parental Controls with the Nintendo Switch Parental Controls app",
+      "url": "https://www.nintendo.com/en-gb/Support/Parental-Controls/How-to-Share-Parental-Controls-using-the-Nintendo-Switch-Parental-Controls-App-3204497.html"
+    },
+    {
+      "title": "Nintendo Support: Set up parental controls on Nintendo Switch 2",
+      "url": "https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/How-to-Set-Up-Adjust-or-Remove-Parental-Controls-on-Nintendo-Switch-2-2843839.html"
+    }
+  ],
+  "related": [
+    "blog/smart-gadget-gifts-security-checklist",
+    "blog/christmas-tech-gifts-by-age",
+    "blog/gaming-handhelds-compared"
+  ],
+  "relatedTitle": "More gift and safety guides",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1638274307910-e89c61d6334c",
+    "alt": "A pile of wrapped presents on a table",
+    "credit": "Dorka Kardos-Latif",
+    "creditUrl": "https://unsplash.com/@dorkakardos"
+  },
+  "type": "post",
+  "date": "2026-12-08",
+  "updated": "2026-12-08",
+  "slug": "blog/set-up-new-gadget-for-child-parental-controls"
+}
