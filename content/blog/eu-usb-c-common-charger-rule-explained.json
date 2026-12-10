@@ -1,0 +1,82 @@
+{
+  "eyebrow": "Explainer · Chargers",
+  "title": "USB-C Charger Rule: What It Means for Gadgets",
+  "description": "The EU common charger rule explained: which gadgets must use USB-C, what changed for laptops in April 2026 and what to check when you buy a charger or cable.",
+  "h1": "The EU's USB-C common charger rule: what it means when you buy gadgets",
+  "intro": "If you have noticed more gadgets shipping with USB-C and fewer chargers in the box, that is partly down to an EU rule. It covers a long list of everyday devices, and from 28 April 2026 it covers laptops too. Here is what the European Commission says the rule does, what it does not do, and a short checklist for buying chargers and cables, whether you shop in the EU, the UK or the US.",
+  "keywords": [
+    "eu usb-c rule",
+    "common charger directive",
+    "usb-c charging rule laptops",
+    "usb-c mandatory eu",
+    "eu charger law explained",
+    "charger not included",
+    "buy device without charger",
+    "usb-c for laptops 2026",
+    "universal charger eu",
+    "usb-c cable buying guide"
+  ],
+  "cardText": "Which devices the EU common charger rule covers, what changed for laptops and how to buy the right USB-C charger.",
+  "blocks": [],
+  "sections": [
+    {
+      "h2": "What is the EU common charger rule?",
+      "html": "<p>The European Commission describes the rule as \"one common charging solution for all\". Its aim is simple: <strong>USB-C is the common port</strong>, so you can charge a supported device with any USB-C charger, whatever the brand. Since <strong>28 December 2024</strong> it has applied to handheld mobile phones, tablets, digital cameras, headphones and headsets, earbuds, portable speakers, handheld video game consoles, e-readers, keyboards, mice and portable navigation systems that are sold in the EU.</p><p>The Commission says it also stops producers from unjustifiably limiting charging speed, so a charger from one brand should not be artificially slowed down on another brand's device.</p>"
+    },
+    {
+      "h2": "What changed for laptops in April 2026?",
+      "html": "<p>The same requirements have applied to <strong>laptops since 28 April 2026</strong>. In practice that means new laptops sold in the EU are designed around USB-C charging rather than brand-specific round or rectangular plugs. The Commission's page does not list exceptions or power limits, so if you are buying a specialist machine such as a high-power gaming laptop, check the product listing or ask the maker how it charges instead of assuming.</p><p>This is an EU rule. We have not found an equivalent legal requirement for the UK or US in the sources we checked, but many products are made for a global market, so USB-C is common everywhere. Treat it as a good sign rather than a guarantee, and check the specifications of the exact model you want.</p>"
+    },
+    {
+      "h2": "Buying a device without a charger",
+      "html": "<p>The rule also lets EU shoppers <strong>buy a new device without a charger</strong> if they already have one. The Commission says it will report by <strong>28 December 2026</strong> on whether this option should be extended to cables. Retailers and makers have to give clear information on the box and in the listing, including the power the device needs, whether it supports fast charging, and a pictogram showing whether a charger is included.</p><p>That is useful when you are buying gifts: a charger you already own may do the job, saving money and e-waste. Just check that its power output matches what the device asks for, as a weak charger will charge slowly.</p>"
+    },
+    {
+      "h2": "Checklist: choosing a USB-C charger and cable",
+      "html": "<ul><li><strong>Match the power.</strong> Look for the wattage your device needs on its box, listing or charging label, and pick a charger that meets or exceeds it.</li><li><strong>Check the cable too.</strong> A cable meant only for low-power charging can limit speed, so buy one rated for the job.</li><li><strong>Be wary of unbranded bargains.</strong> Unsafe chargers are a real risk; follow our guide to <a href=\"/blog/unsafe-chargers-power-banks-how-to-check/\">checking chargers and power banks</a> and look for proper safety marks.</li><li><strong>Wireless is separate.</strong> The rule is about the wired port. For magnetic pads, see <a href=\"/blog/qi2-wireless-charging-explained/\">Qi2 explained</a>.</li><li><strong>Buying for gifts?</strong> Our <a href=\"/blog/christmas-tech-gifts-by-age/\">Christmas tech gifts by age</a> list pairs well with a quick charger check.</li></ul>"
+    },
+    {
+      "h2": "Will old chargers stop working?",
+      "html": "<p>No. The rule governs what manufacturers must sell in the EU from the dates above, not what you already own. Older devices with other connectors keep working with their existing cables. The change shows up as new products arrive, so a mixed drawer of cables will take a few years to tidy up.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which devices does the EU USB-C rule cover?",
+      "a": "According to the European Commission: handheld mobile phones, tablets, digital cameras, headphones, headsets, earbuds, portable speakers, handheld video game consoles, e-readers, keyboards, mice and portable navigation systems since 28 December 2024, and laptops since 28 April 2026."
+    },
+    {
+      "q": "Can I still buy a laptop or phone without a charger?",
+      "a": "Yes. The rule lets consumers buy a new device without a charger. The Commission plans to report by 28 December 2026 on whether that should extend to cables."
+    },
+    {
+      "q": "Does the rule apply in the UK or US?",
+      "a": "It is an EU rule. We did not find an equivalent legal requirement for the UK or US, but many global products use USB-C anyway. Check the exact model's specifications."
+    },
+    {
+      "q": "Will any USB-C charger charge any device at full speed?",
+      "a": "Any USB-C charger can charge a supported device, but speed depends on the power the charger, cable and device support. Check the wattage on your device's box and the charger."
+    }
+  ],
+  "sources": [
+    {
+      "title": "European Commission: One common charging solution for all",
+      "url": "https://single-market-economy.ec.europa.eu/sectors/electrical-and-electronic-engineering-industries-eei/radio-equipment-directive-red/one-common-charging-solution-all_en"
+    }
+  ],
+  "related": [
+    "blog/unsafe-chargers-power-banks-how-to-check",
+    "blog/qi2-wireless-charging-explained"
+  ],
+  "relatedTitle": "More on chargers",
+  "date": "2026-12-10",
+  "updated": "2026-12-10",
+  "slug": "blog/eu-usb-c-common-charger-rule-explained",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1526738549149-8e07eca6c147",
+    "alt": "A silver iPhone next to a cup and a MacBook",
+    "credit": "AltumCode",
+    "creditUrl": "https://unsplash.com/@altumcode"
+  }
+}
