@@ -1,0 +1,89 @@
+{
+  "eyebrow": "Phones · Privacy",
+  "title": "Selling an Old Phone: How to Wipe It Properly",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "type": "post",
+  "slug": "blog/sell-old-phone-wipe-it-properly",
+  "description": "How to wipe an old phone before selling or trading it in: back up, sign out, erase iPhone and Android properly, handle eSIMs and avoid handing over your data.",
+  "h1": "Selling or trading in an old phone: how to wipe it properly first",
+  "intro": "A new phone under the tree often means an old one in a drawer, and many people sell or trade it in to help pay for the upgrade. Before it leaves your hands, it needs more than a quick delete. Here is a plain checklist for iPhone and Android, based on the makers' own instructions.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/5_different_Smartphones.jpg/1920px-5_different_Smartphones.jpg",
+    "alt": "Five different smartphones laid out side by side",
+    "credit": "Kskhh / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
+  },
+  "keywords": [
+    "how to wipe old phone",
+    "factory reset before selling phone",
+    "sell old iphone",
+    "sell old android phone",
+    "trade in phone checklist",
+    "erase all content and settings",
+    "before you sell your phone",
+    "phone trade in tips",
+    "reset android phone",
+    "delete data old phone",
+    "sell old phone safely",
+    "recycle old phone"
+  ],
+  "cardText": "A step-by-step checklist to back up, sign out and erase an iPhone or Android phone before it leaves your hands.",
+  "blocks": [],
+  "sections": [
+    {
+      "h2": "Step 1: back up and move your data first",
+      "html": "<p>A reset erases everything on the phone, so make sure your photos, messages and apps are safely copied to the new device or a backup before you start. Apple notes that a backup lets you move your content, settings and apps to a new or erased iPhone, and Google’s guide warns that a factory reset erases the data from the phone: anything saved in your Google Account can be restored, but apps and their data are uninstalled.</p><p>Check the new phone has everything before you wipe the old one. It is the one step you can’t undo.</p>"
+    },
+    {
+      "h2": "Step 2: sign out and unlink accounts",
+      "html": "<p>Apple’s guidance for selling, giving away or trading in an iPhone includes signing out of iCloud and the iTunes &amp; App Store, unpairing a paired Apple Watch, removing cards and passes from Wallet and, if you are moving to a non-Apple phone, deregistering iMessage. Erasing the iPhone also switches off Find My and Activation Lock, which is what lets the next owner set it up.</p><p>On Android, Google asks you to confirm that a Google Account is on the phone and that you know the password and screen lock before you reset. If you recently changed your account password, it advises waiting 24 hours before resetting.</p>"
+    },
+    {
+      "h2": "Step 3: erase the phone the right way",
+      "html": "<ul><li><strong>iPhone:</strong> go to Settings &gt; General &gt; Transfer or Reset &gt; Erase All Content and Settings, then follow the prompts. If the phone has an eSIM, you will be asked whether to erase it; Apple says to contact your network if you delete it and want your plan reactivated.</li><li><strong>Android:</strong> charge it to at least 70%, connect to Wi-Fi or mobile data and use the factory reset option in Settings. Google says it can take up to an hour. Exact menu names vary by maker, so check your manufacturer’s support page.</li></ul><p>Wait for the setup screen (“Hello” on iPhone) before you hand it over.</p>"
+    },
+    {
+      "h2": "Trading in at a shop? Don't wipe it first",
+      "html": "<p>Apple says that if you’re trading in at an Apple Store, you should stop before erasing: the specialist completes the remaining steps with you. Other retailers and carriers may have their own rules, so read the trade-in terms first. Also finish any pending repair before trade-in, and note you may need your account password in store.</p><p>If you are weighing used or refurbished options for the upgrade itself, see our guide to <a href=\"/blog/buying-refurbished-tech/\">buying refurbished tech</a> and your <a href=\"/blog/returning-viral-gadgets-your-rights/\">returns rights</a>.</p>"
+    },
+    {
+      "h2": "Before you sell: final checks",
+      "html": "<ul><li>Remove your SIM and any memory card.</li><li>Take off the case and screen protector so the buyer sees the real condition. Describe scratches honestly.</li><li>Keep the original box, charger and proof of purchase if you still have them.</li><li>Sell through a platform with buyer and seller protection, and avoid paying or receiving by methods that can’t be reversed.</li></ul><p>If the phone is too old or damaged to sell, do not bin it: a swollen or damaged battery is a fire risk, so follow our guide to <a href=\"/blog/dispose-old-gadget-batteries-safely/\">disposing of old gadget batteries safely</a>. For a general security routine on new gadgets, see the <a href=\"/blog/smart-gadget-gifts-security-checklist/\">smart gadget gifts security checklist</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is deleting my photos enough before selling a phone?",
+      "a": "No. Deleting files by hand leaves accounts, settings and other data in place. Use the phone’s erase or factory reset option after backing up and signing out."
+    },
+    {
+      "q": "Should I factory reset before trading in at a store?",
+      "a": "It depends on the retailer. Apple says that for an in-store trade-in you should not erase the device, because the specialist completes the steps with you. Check your retailer’s terms."
+    },
+    {
+      "q": "How long does a factory reset take?",
+      "a": "Google says an Android reset can take up to an hour and the phone should be charged to at least 70%. An iPhone reset also needs time to finish, so don’t interrupt it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: What to do before you sell, give away or trade in your iPhone or iPad",
+      "url": "https://support.apple.com/en-gb/109511"
+    },
+    {
+      "title": "Apple Support: Erase iPhone",
+      "url": "https://support.apple.com/en-gb/108931"
+    },
+    {
+      "title": "Google Help: Factory reset your Android phone",
+      "url": "https://support.google.com/android/answer/6088915"
+    }
+  ],
+  "related": [
+    "blog/buying-refurbished-tech",
+    "blog/dispose-old-gadget-batteries-safely",
+    "blog/smart-gadget-gifts-security-checklist"
+  ],
+  "relatedTitle": "Related reading"
+}
